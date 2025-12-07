@@ -1,0 +1,45 @@
+{
+    "success": true,
+    "message": "Account and card created successfully",
+    "account": {
+        "account_token": "14ec4f6b-e89b-4bd1-a95e-60c4ac2b50f9",
+        "status": "ACCEPTED",
+        "status_reasons": [],
+        "token": "7e5de9f9-d030-43ff-b467-e53f22f55354",
+        "created": "2025-12-07T10:06:24.946525"
+    },
+    "card": {
+        "created": "2025-12-07T10:06:25Z",
+        "token": "284f78eb-0bd6-49eb-b4d3-35e7ef036515",
+        "last_four": "6783",
+        "hostname": "",
+        "memo": "User Primary Card",
+        "type": "VIRTUAL",
+        "exp_month": "12",
+        "exp_year": "2031",
+        "spend_limit": 100000,
+        "spend_limit_duration": "MONTHLY",
+        "state": "OPEN",
+        "funding": null,
+        "auth_rule_tokens": [],
+        "replacement_for": null,
+        "substatus": null,
+        "comment": "",
+        "card_program_token": "00000000-0000-0000-3000-000000000000",
+        "account_token": "14ec4f6b-e89b-4bd1-a95e-60c4ac2b50f9",
+        "product_id": null,
+        "digital_card_art_token": null,
+        "cardholder_currency": "USD",
+        "pin_status": "NOT_SET",
+        "pending_commands": [],
+        "network_program_token": "",
+        "pan": "4111111693706783",
+        "cvv": "496"
+    }
+}   
+
+// transaction create
+{
+  "token": "86a18e52-eabc-4900-bfc3-94b92dd12500",
+  "debugging_request_id": "ffb8440c-3259-4943-88b4-c0cec990a158"
+}
